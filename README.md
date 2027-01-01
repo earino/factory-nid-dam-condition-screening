@@ -15,6 +15,14 @@ configs:
     path: extract/private/holdout.csv
 ---
 
+<!-- dataset-factory:links -->
+**Dataset Factory · v-3daa6a4ba8c064c3**
+
+[Dataset website](https://earino.github.io/factory-nid-dam-condition-screening/versions/v-3daa6a4ba8c064c3/) · [GitHub release](https://github.com/earino/factory-nid-dam-condition-screening/releases/tag/v-3daa6a4ba8c064c3) · [Hugging Face](https://huggingface.co/datasets/earino/factory-nid-dam-condition-screening/tree/v-3daa6a4ba8c064c3) · [Catalogue](https://earino.github.io/dataset-factory-site/)
+
+Artifact: f0f3b11ae4c56691344af1c7c65cdadf5cc3bcfe38e0566625da7a0c94c21fb9
+<!-- /dataset-factory:links -->
+
 # Predicting poor or unsatisfactory condition ratings for U.S. dams from structural and hazard attributes at the time of assessment
 
 Given only the physical, hydraulic, ownership and downstream-hazard attributes recorded for a dam, will the regulating agency rate its condition as Poor or Unsatisfactory at the upcoming condition assessment?
