@@ -1,0 +1,352 @@
+{
+  "publisher-terms.snapshot": {
+    "url": "https://www.transtats.bts.gov/NTADmetadata/Automated/USDOT_BTS_NTAD_Dams.xml",
+    "bytes": 29128,
+    "sha256": "c724599e3b1b9e9e3812cebaa264b99f32a0fc5b059a7664285881b8df1c7d24",
+    "retrieved_at_unix": 1798801762.4281712,
+    "transport_attempts": 1
+  },
+  "publisher-documentation.snapshot": {
+    "url": "https://www.transtats.bts.gov/NTADmetadata/Automated/USDOT_BTS_NTAD_Dams.xml",
+    "bytes": 29128,
+    "sha256": "c724599e3b1b9e9e3812cebaa264b99f32a0fc5b059a7664285881b8df1c7d24",
+    "retrieved_at_unix": 1798801763.2254884,
+    "transport_attempts": 1
+  },
+  "nid_count.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&returnCountOnly=true",
+    "bytes": 15,
+    "sha256": "7800eed307c879d8ce8644ce244daa7314fb86a0c5d6143e29aeefa17ad92a73",
+    "retrieved_at_unix": 1798801769.5246327,
+    "transport_attempts": 1
+  },
+  "nid_page_00000.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=0&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1214736,
+    "sha256": "12f4f0fd21a46cbc5a7a66b6e0e8b0e63c693c1c91356525d2e3eea4c2877303",
+    "retrieved_at_unix": 1798801771.321354,
+    "transport_attempts": 1
+  },
+  "nid_page_00001.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=2000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1211247,
+    "sha256": "3487f55b3439c8b49bafdcb0b305b56adf83c42993f67b6c5a902e3dcbe2394f",
+    "retrieved_at_unix": 1798801779.8458185,
+    "transport_attempts": 1
+  },
+  "nid_page_00002.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=4000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1234317,
+    "sha256": "c00b8c7b56db0c43fbf6a8f4362cc7c05e5b8ae82f4e489986c1d7b94d09b12a",
+    "retrieved_at_unix": 1798801783.3904219,
+    "transport_attempts": 1
+  },
+  "nid_page_00003.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=6000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1235574,
+    "sha256": "500df8243ddf49dfaf1f2f90dd774b7479493f681281c3977488a008ee4e238c",
+    "retrieved_at_unix": 1798801785.2968676,
+    "transport_attempts": 1
+  },
+  "nid_page_00004.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=8000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1219550,
+    "sha256": "14423c2afe313aab5afb8b9a33e5a85324d275a10ed93f41b51147748918e865",
+    "retrieved_at_unix": 1798801789.2122903,
+    "transport_attempts": 1
+  },
+  "nid_page_00005.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=10000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1218702,
+    "sha256": "2a78fbd76195a518ec61a7b784846c488900edf3d00cc8d741566d67385a6b46",
+    "retrieved_at_unix": 1798801791.1996827,
+    "transport_attempts": 1
+  },
+  "nid_page_00006.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=12000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1221737,
+    "sha256": "4fb424badf85a7dbbcf0fca5946486de108cc4b5eef0a7c18f399c8b5313da21",
+    "retrieved_at_unix": 1798801793.7213953,
+    "transport_attempts": 1
+  },
+  "nid_page_00007.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=14000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1242243,
+    "sha256": "de3a0920dfba5919d7e852de147b44d81aa63903f253be121fe4bcdb3385c46d",
+    "retrieved_at_unix": 1798801796.472304,
+    "transport_attempts": 1
+  },
+  "nid_page_00008.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=16000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1235769,
+    "sha256": "deaf1d2737dbe0fe3c9b4c84cb1b640d1d41f95547403acebee443fa6094fca7",
+    "retrieved_at_unix": 1798801798.523923,
+    "transport_attempts": 1
+  },
+  "nid_page_00009.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=18000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1223107,
+    "sha256": "0d276ccd9d3d1c53ab98132f75adffd2a277ca746ed317d8498aeb77bc84e700",
+    "retrieved_at_unix": 1798801800.7184107,
+    "transport_attempts": 1
+  },
+  "nid_page_00010.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=20000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1224863,
+    "sha256": "6d6250f05ba53207531b4ad24f6441669bcc58be180c2e7fa4a4f34bc5a1efe5",
+    "retrieved_at_unix": 1798801803.6083853,
+    "transport_attempts": 1
+  },
+  "nid_page_00011.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=22000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1215485,
+    "sha256": "a73d7ef00ef576004277226d206d54e95e8ab7ee69c1aa307c0cf9a1cb7cb38d",
+    "retrieved_at_unix": 1798801805.5263617,
+    "transport_attempts": 1
+  },
+  "nid_page_00012.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=24000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1202215,
+    "sha256": "d55d730a2585c6a9ffbca83e99552dfe76554f535d87d4cbe3db1d4e2a2ba616",
+    "retrieved_at_unix": 1798801808.73134,
+    "transport_attempts": 1
+  },
+  "nid_page_00013.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=26000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1227945,
+    "sha256": "764e2d0c44cd07a4d7f63e0dee9ea36cb6908769f24ac637dd9c1ef3cdb9e954",
+    "retrieved_at_unix": 1798801811.794663,
+    "transport_attempts": 1
+  },
+  "nid_page_00014.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=28000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1221990,
+    "sha256": "f0fda860c5b6db9bd41e2af108328c4e7e2e75d07a50f67221a310085dfbd07e",
+    "retrieved_at_unix": 1798801814.028166,
+    "transport_attempts": 1
+  },
+  "nid_page_00015.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=30000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1231557,
+    "sha256": "9678275c1b7ce835710822b59c41e0185a382abe8ef846e33319c4261ab96538",
+    "retrieved_at_unix": 1798801822.1541698,
+    "transport_attempts": 1
+  },
+  "nid_page_00016.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=32000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1227839,
+    "sha256": "6ea49655720ef5b690a62510575689317b0876814deae092b3bb3f33bf0a5ef8",
+    "retrieved_at_unix": 1798801824.9295905,
+    "transport_attempts": 1
+  },
+  "nid_page_00017.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=34000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1221557,
+    "sha256": "225b737243efbbe2aa5f485477b4a0116ec84f579049b8d955bee5994f95dc37",
+    "retrieved_at_unix": 1798801826.9958034,
+    "transport_attempts": 1
+  },
+  "nid_page_00018.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=36000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1226644,
+    "sha256": "e2acbd47f3e82e9c6b52b8032ad0d8aa5b13bf11a4500a132634449c987e998d",
+    "retrieved_at_unix": 1798801829.0539856,
+    "transport_attempts": 1
+  },
+  "nid_page_00019.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=38000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1220868,
+    "sha256": "c3956b00b6e91f236acdd2bfb5bd920325ff02297a278f1af6bbf8e0a87c4e36",
+    "retrieved_at_unix": 1798801830.959634,
+    "transport_attempts": 1
+  },
+  "nid_page_00020.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=40000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1215139,
+    "sha256": "55e066aa75cd7b34c5c0f19dacc40bb8933fc01258302405f48db965dbaf0cbb",
+    "retrieved_at_unix": 1798801832.8447032,
+    "transport_attempts": 1
+  },
+  "nid_page_00021.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=42000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1216594,
+    "sha256": "26032ec1f9ae9d4c2b82b109b24019b30e06c8bb558c6ff968323fad385ca7cb",
+    "retrieved_at_unix": 1798801835.2242565,
+    "transport_attempts": 1
+  },
+  "nid_page_00022.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=44000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1223772,
+    "sha256": "8bee1b5ef004f9f8ef69d2326e59afc86c0518710647c16106bdbf94901677f7",
+    "retrieved_at_unix": 1798801838.7201767,
+    "transport_attempts": 1
+  },
+  "nid_page_00023.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=46000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1213282,
+    "sha256": "5dc258e0b463d38857605d8a448c0806f1869e74ece5b922db92482140e598ca",
+    "retrieved_at_unix": 1798801840.5870323,
+    "transport_attempts": 1
+  },
+  "nid_page_00024.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=48000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1225858,
+    "sha256": "fb31949854e1a036f5c7ac69e005df6dc7fd57bccddc8f27d58c9ec6b94e3ef7",
+    "retrieved_at_unix": 1798801843.0962949,
+    "transport_attempts": 1
+  },
+  "nid_page_00025.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=50000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1226478,
+    "sha256": "e00acd79ab3fab133ac267fd47663a54bc80273fe30ecd5ccebc4eabb5421286",
+    "retrieved_at_unix": 1798801845.736758,
+    "transport_attempts": 1
+  },
+  "nid_page_00026.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=52000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1229620,
+    "sha256": "2dd55b311fb2406885a6fb4a29293373ee65e897bf2fc28881b7195ef7bb7e92",
+    "retrieved_at_unix": 1798801847.856969,
+    "transport_attempts": 1
+  },
+  "nid_page_00027.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=54000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1236598,
+    "sha256": "c155ab4ca597a7ea1dea7958d05ac6cbd372faf990b90a8f227540761fd5339d",
+    "retrieved_at_unix": 1798801849.9673588,
+    "transport_attempts": 1
+  },
+  "nid_page_00028.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=56000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1226577,
+    "sha256": "71526ed48a1911263065a2ca7b1922a696dd3727ad6b7fd2f67ca35303048d38",
+    "retrieved_at_unix": 1798801852.0693614,
+    "transport_attempts": 1
+  },
+  "nid_page_00029.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=58000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1221419,
+    "sha256": "00c4d4394bda48ad62801d6f8d975a3c6002d264110a81708b4dd2471e9329e7",
+    "retrieved_at_unix": 1798801854.396054,
+    "transport_attempts": 1
+  },
+  "nid_page_00030.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=60000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1219817,
+    "sha256": "c5da8179588b53c3d295d85096d124759646a8a167788f0ac8aad84b9bdfe61c",
+    "retrieved_at_unix": 1798801856.6291122,
+    "transport_attempts": 1
+  },
+  "nid_page_00031.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=62000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1220723,
+    "sha256": "0ea25b876fe03dc01e468e36cf22b606b9d44dc585c70e0b23a8748ae2054d04",
+    "retrieved_at_unix": 1798801858.7423675,
+    "transport_attempts": 1
+  },
+  "nid_page_00032.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=64000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1212386,
+    "sha256": "b34bb0d2e7c0a63e32fea71f543faff5a438861afa4b412156287f7220072f6c",
+    "retrieved_at_unix": 1798801860.6384509,
+    "transport_attempts": 1
+  },
+  "nid_page_00033.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=66000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1234861,
+    "sha256": "7af6e382e5cd6ac60f0737eb6a41fa2a3ab00a211d7ec9f2ef2b45d2d97cd527",
+    "retrieved_at_unix": 1798801862.9825974,
+    "transport_attempts": 1
+  },
+  "nid_page_00034.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=68000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1218489,
+    "sha256": "a3b4fc041b1237d725abfb99c09ea8fe2accb3816728918314ec156489601a0b",
+    "retrieved_at_unix": 1798801865.0675678,
+    "transport_attempts": 1
+  },
+  "nid_page_00035.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=70000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1214391,
+    "sha256": "b7686096d390a3fe98bcebe8e2d7209ec43607806f8574e2b1a66fcebde1b912",
+    "retrieved_at_unix": 1798801866.9907644,
+    "transport_attempts": 1
+  },
+  "nid_page_00036.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=72000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1232465,
+    "sha256": "2f725612ce5175c2869c24be388ef9153d779f01db3d885f5487f71ac4accbec",
+    "retrieved_at_unix": 1798801869.277486,
+    "transport_attempts": 1
+  },
+  "nid_page_00037.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=74000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1230371,
+    "sha256": "d059e7f31c9ecfc307c273c1cf1db317c2f1188f9562877fab967aeddff82a0b",
+    "retrieved_at_unix": 1798801871.45644,
+    "transport_attempts": 1
+  },
+  "nid_page_00038.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=76000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1234618,
+    "sha256": "31ecab617c5f8c9b7890c2e40805da38b8ab3d1d5c45b43ce1b2e0602b130340",
+    "retrieved_at_unix": 1798801873.9039652,
+    "transport_attempts": 1
+  },
+  "nid_page_00039.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=78000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1222874,
+    "sha256": "56a930b4ab44aa965fbd11a93f19e2faef4b365c5c663840b44d8c7dbd8dcde2",
+    "retrieved_at_unix": 1798801877.2180736,
+    "transport_attempts": 1
+  },
+  "nid_page_00040.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=80000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1223456,
+    "sha256": "c93cf22170146173a2b8934f0f877b455d8fd034bfb65d5b1df8fcd71bdf0771",
+    "retrieved_at_unix": 1798801879.3846662,
+    "transport_attempts": 1
+  },
+  "nid_page_00041.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=82000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1221015,
+    "sha256": "1c8730a965a7da62f669d901f579bab11092edb12a8528f16683f43c6a1daddb",
+    "retrieved_at_unix": 1798801881.2989917,
+    "transport_attempts": 1
+  },
+  "nid_page_00042.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=84000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1217312,
+    "sha256": "fb8b4de5a4ece833e589c52fe62df1d5bee0bc1746882c71ee222280800f9c11",
+    "retrieved_at_unix": 1798801883.6504376,
+    "transport_attempts": 1
+  },
+  "nid_page_00043.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=86000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1248520,
+    "sha256": "2755743957ad776bc4e6eb23adb807e5042ed7978ed123057463dfafca7617eb",
+    "retrieved_at_unix": 1798801886.4664404,
+    "transport_attempts": 1
+  },
+  "nid_page_00044.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=88000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1220970,
+    "sha256": "9a2f063a3de3011d64eca0e67580b162c60b38cfb331c7d81f837de4ddd25fd4",
+    "retrieved_at_unix": 1798801888.5828826,
+    "transport_attempts": 1
+  },
+  "nid_page_00045.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=90000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 1215925,
+    "sha256": "0c0e7fe7d69e76df5cb110469f2ab3599a1219ed2a129dd4803aac27d521725b",
+    "retrieved_at_unix": 1798801890.6923022,
+    "transport_attempts": 1
+  },
+  "nid_page_00046.json": {
+    "url": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&f=json&outFields=OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE&returnGeometry=false&resultOffset=92000&resultRecordCount=2000&orderByFields=OBJECTID+ASC",
+    "bytes": 415379,
+    "sha256": "10d12931f7d32477de2dc0354f9cebb9e8b6dc41a88a2b9cc222dd4f747c9ca0",
+    "retrieved_at_unix": 1798801892.4381263,
+    "transport_attempts": 1
+  }
+}

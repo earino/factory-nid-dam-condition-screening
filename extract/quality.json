@@ -1,0 +1,462 @@
+{
+  "carry_columns": [
+    "assessment_date"
+  ],
+  "evaluation_contract": {
+    "access": "isolated_rows",
+    "cross_row_audit": {
+      "auxiliary_files_review": "Only the three declared CSVs are written; no auxiliary evaluation files.",
+      "probes": [],
+      "rationale": "The register holds one assessment per main dam, so rows are independent and NIDID sets are disjoint across the chronological splits; the build asserts that disjointness."
+    },
+    "feature_evidence": {
+      "age_at_assessment": {
+        "availability": "Derived as assessment year minus YEAR_COMPLETED. Completion year is a standing register fact, but the value on file at each historical assessment is not documented.",
+        "source": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json ; https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf",
+        "status": "assumed"
+      },
+      "assessment_date": {
+        "availability": "CONDITION_ASSESS_DATE is an esriFieldTypeDate returned as epoch milliseconds; the observed sample CA00358 returns 1787659200000, which is 2026-08-25T12:00:00Z. The build checks the conversion on an observed row.",
+        "source": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json ; https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf",
+        "status": "verified"
+      },
+      "dam_height_ft": {
+        "availability": "Documented DAM_HEIGHT in feet; the current snapshot does not prove the value was on file before each assessment.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "dam_length_ft": {
+        "availability": "Documented crest length in feet; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "drainage_area_sq_mi": {
+        "availability": "Documented upstream catchment area in square miles; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "hazard_potential": {
+        "availability": "Documented downstream consequence class, assigned independently of the condition rating. The service also emits a Not Available placeholder token, which the build treats as missing rather than as a category; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "latitude": {
+        "availability": "Documented NAD83 decimal-degree latitude; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "longitude": {
+        "availability": "Documented NAD83 decimal-degree longitude; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "max_discharge_cfs": {
+        "availability": "Documented spillway capacity in cubic feet per second; often missing, left missing rather than zero; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "max_storage_acre_ft": {
+        "availability": "Documented maximum storage in acre-feet; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "nid_height_ft": {
+        "availability": "Documented rounded NID height in feet; historical availability assumed.",
+        "source": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json ; https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf",
+        "status": "assumed"
+      },
+      "nid_storage_acre_ft": {
+        "availability": "Documented NID storage in acre-feet; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "nidid": {
+        "availability": "Official NID identifier returned as a string; the sample row CA00358 confirms the value and format, and IS_ASSOCIATED_STRUCTURE=No limits the set to main dams.",
+        "source": "https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json ; https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf",
+        "status": "verified"
+      },
+      "normal_storage_acre_ft": {
+        "availability": "Documented normal storage in acre-feet; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "primary_dam_type": {
+        "availability": "Documented construction type; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "primary_owner_type": {
+        "availability": "Documented ownership class, not owner names; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "primary_purpose": {
+        "availability": "Documented reservoir purpose; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "primary_source_agency": {
+        "availability": "Documented calculated source-agency field; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "spillway_type": {
+        "availability": "Documented controlled, uncontrolled or none classification; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "spillway_width_ft": {
+        "availability": "Documented spillway width in feet; frequently missing, left missing rather than zero; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "state": {
+        "availability": "Documented jurisdiction control; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "surface_area_acres": {
+        "availability": "Documented reservoir surface area in acres; historical availability assumed.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      },
+      "year_completed": {
+        "availability": "Documented register field; the current value is not proven to have been on file at each historical assessment.",
+        "source": "https://files.hawaii.gov/dbedt/op/gis/data/NID_Hawaii_DataDictionary_20231127.pdf ; https://geospatial.sec.usace.army.mil/dls/rest/services/NID/National_Inventory_of_Dams_Public_Service/FeatureServer/0/query?where=1%3D1&outFields=*&resultRecordCount=2&f=json",
+        "status": "assumed"
+      }
+    },
+    "limitations": [
+      "Current-vintage snapshot: attributes are as recorded in the register now, not proven to be the values on file at each historical assessment date.",
+      "No per-row publication ledger exists for this register, so when each training label became available is unverified; the assessment date is the event date and every training assessment precedes the eval window.",
+      "The service emits a Not Available placeholder in CONDITION_ASSESSMENT that the published data dictionary does not enumerate; it is treated as unrated and excluded with its count reported, alongside Not Rated and blank ratings.",
+      "One assessment per dam in the snapshot: a cross-sectional screen, not a deterioration forecast.",
+      "The label is a state-varying regulatory judgement; state and source-agency base rates are required controls and possible shortcuts.",
+      "Rated dams are a non-random subset because roughly 60 percent of records are Not Rated or blank.",
+      "Condition ratings are coarse and partly judgemental; inter-rater reliability is unpublished.",
+      "The service rejected unsupported output formats and intermittently failed requests during research, so the build pages JSON, retries through fetch and checksums each page.",
+      "Excluded to avoid leakage: CONDITION_ASSESSMENT, CONDITION_ASSESS_DATE as a feature, OPERATIONAL_STATUS, LAST_INSPECTION_DATE, DATA_UPDATED and YEARS_MODIFIED."
+    ],
+    "selection": {
+      "evidence": "Rows are assessment events recorded on CONDITION_ASSESS_DATE; the half-open windows are fixed on that date and one row per NIDID means no entity crosses a boundary. Eligibility requires a recorded rating category but never a particular outcome value.",
+      "kind": "prediction_time"
+    },
+    "training_label_timing": "unverified",
+    "use": "retrospective_research",
+    "vintage": {
+      "evidence": "USACE NID public feature service, 2026 register snapshot; the NTAD metadata record for the same dataset is dated 2026-11-02. Attributes are as recorded now, not as of each assessment date.",
+      "kind": "current_snapshot"
+    }
+  },
+  "event_key_column": "assessment_date",
+  "expected_duplicate_ids": 0,
+  "external_threshold": null,
+  "features": [
+    "year_completed",
+    "age_at_assessment",
+    "dam_height_ft",
+    "dam_length_ft",
+    "nid_height_ft",
+    "nid_storage_acre_ft",
+    "max_storage_acre_ft",
+    "normal_storage_acre_ft",
+    "surface_area_acres",
+    "drainage_area_sq_mi",
+    "primary_dam_type",
+    "spillway_type",
+    "spillway_width_ft",
+    "max_discharge_cfs",
+    "hazard_potential",
+    "primary_purpose",
+    "primary_owner_type",
+    "state",
+    "primary_source_agency",
+    "latitude",
+    "longitude"
+  ],
+  "features_documented_at": "prediction_time",
+  "high_cardinality_columns": [
+    "nidid",
+    "assessment_date",
+    "state",
+    "dam_length_ft",
+    "drainage_area_sq_mi",
+    "max_discharge_cfs",
+    "max_storage_acre_ft",
+    "normal_storage_acre_ft",
+    "surface_area_acres"
+  ],
+  "id_columns": [
+    "nidid"
+  ],
+  "label_source_columns": [
+    "CONDITION_ASSESSMENT"
+  ],
+  "measurements": [
+    {
+      "column": "dam_height_ft",
+      "frame": "NID DAM_HEIGHT, as-built structure height",
+      "unit": "feet"
+    },
+    {
+      "column": "dam_length_ft",
+      "frame": "NID DAM_LENGTH, crest length",
+      "unit": "feet"
+    },
+    {
+      "column": "nid_height_ft",
+      "frame": "NID NID_HEIGHT, rounded height",
+      "unit": "feet"
+    },
+    {
+      "column": "nid_storage_acre_ft",
+      "frame": "NID NID_STORAGE, reservoir storage",
+      "unit": "acre-feet"
+    },
+    {
+      "column": "max_storage_acre_ft",
+      "frame": "NID MAX_STORAGE, maximum reservoir storage",
+      "unit": "acre-feet"
+    },
+    {
+      "column": "normal_storage_acre_ft",
+      "frame": "NID NORMAL_STORAGE, normal reservoir storage",
+      "unit": "acre-feet"
+    },
+    {
+      "column": "surface_area_acres",
+      "frame": "NID SURFACE_AREA, reservoir surface area",
+      "unit": "acres"
+    },
+    {
+      "column": "drainage_area_sq_mi",
+      "frame": "NID DRAINAGE_AREA, upstream catchment area",
+      "unit": "square miles"
+    },
+    {
+      "column": "spillway_width_ft",
+      "frame": "NID SPILLWAY_WIDTH, spillway width",
+      "unit": "feet"
+    },
+    {
+      "column": "max_discharge_cfs",
+      "frame": "NID MAX_DISCHARGE, spillway capacity",
+      "unit": "cubic feet per second"
+    },
+    {
+      "column": "age_at_assessment",
+      "frame": "assessment year minus YEAR_COMPLETED",
+      "unit": "years"
+    },
+    {
+      "column": "latitude",
+      "frame": "NID latitude at dam centerline, NAD83",
+      "unit": "decimal degrees"
+    },
+    {
+      "column": "longitude",
+      "frame": "NID longitude at dam centerline, NAD83",
+      "unit": "decimal degrees"
+    }
+  ],
+  "name": "nid-dam-condition-screening",
+  "positive_label": 1,
+  "post_hoc_columns": [
+    "CONDITION_ASSESSMENT",
+    "OPERATIONAL_STATUS",
+    "LAST_INSPECTION_DATE",
+    "DATA_UPDATED",
+    "YEARS_MODIFIED"
+  ],
+  "split_windows": {
+    "eval": {
+      "end": "2025-01-01T00:00:00.000",
+      "start": "2024-01-01T00:00:00.000"
+    },
+    "holdout": {
+      "end": null,
+      "start": "2025-01-01T00:00:00.000"
+    },
+    "train": {
+      "end": "2024-01-01T00:00:00.000",
+      "start": null
+    }
+  },
+  "splits": {
+    "train": "public/train.csv",
+    "eval": "public/eval.csv",
+    "holdout": "private/holdout.csv"
+  },
+  "target": "poor_or_unsatisfactory",
+  "task": {
+    "decision_user": "A state or federal dam-safety program deciding which non-federal dams to inspect or review first, and which owners to contact about remedial work, before committing scarce inspection capacity.",
+    "outcome_horizon": "Contemporaneous single assessment event; one row per main dam.",
+    "population": "Main dam structures only: IS_ASSOCIATED_STRUCTURE is No; CONDITION_ASSESSMENT in Poor, Unsatisfactory, Fair, Satisfactory; CONDITION_ASSESS_DATE not null; YEAR_COMPLETED 1800 through the assessment year; DAM_HEIGHT above 0; NID_STORAGE above 0. Not Rated, the service placeholder Not Available and blank ratings are unrated and excluded with their counts reported.",
+    "prediction_time": "The date the condition assessment was recorded (CONDITION_ASSESS_DATE), treated as the instant just before the field inspection and rating that produced the label.",
+    "question": "Given only the physical, hydraulic, ownership, downstream-hazard, location and administrative attributes recorded for a dam, will the regulating agency rate its condition as Poor or Unsatisfactory at the upcoming condition assessment?",
+    "simple_references": "Majority class; hazard-potential base rates; state base rates; a single-feature age logistic; a size-only NID_STORAGE logistic. Baselines fit on train only.",
+    "split_policy": "Chronological on CONDITION_ASSESS_DATE with fixed, frozen boundaries: train = assessment date <= 2023-12-31; eval = 2024-01-01 to 2024-12-31; holdout = assessment date >= 2025-01-01. No embargo interval is required because the snapshot holds one assessment per dam, so no dam appears in two splits; the entity-disjointness that an embargo would buy is already structural. Boundaries are fixed before any model is fit and are not tuned.",
+    "target": "y = 1 if CONDITION_ASSESSMENT is 'Poor' or 'Unsatisfactory'; y = 0 if it is 'Fair' or 'Satisfactory'. Records with 'Not Rated' or a blank rating are excluded from the labelled population, not assigned a negative label.",
+    "usefulness": "The label is an agency judgement recorded after a field inspection; it is not a field that can be copied from an input. Reproducing it requires combining age, size, type, spillway capacity and consequence class, and the residual is genuinely informative for triage. A model that only learns which states rate harshly is a distinct, checkable failure mode rather than the task itself, since jurisdiction is an explicit control and a state-base-rate baseline is required."
+  },
+  "threshold_seconds": null,
+  "time_column": "assessment_date",
+  "timing": {
+    "features": {
+      "period": null,
+      "published_days_after_period_end": null,
+      "source_kind": "administrative_record"
+    },
+    "observations": [],
+    "prediction_instant": {
+      "citation": "Per-row CONDITION_ASSESS_DATE is the administrative assessment event; the register documents no reporting period or publication lag, so no lag is claimed.",
+      "days_after_period_end": null,
+      "kind": "event_time",
+      "period": null
+    },
+    "row_selection": {
+      "fields": [
+        "CONDITION_ASSESS_DATE",
+        "IS_ASSOCIATED_STRUCTURE",
+        "CONDITION_ASSESSMENT"
+      ],
+      "latest_period_used": "all available",
+      "rule": "Every main-dam record carrying one of the four rated condition values and a non-null assessment date is eligible; eligibility never depends on the label value and no record is selected by outcome."
+    }
+  },
+  "unit_validation": {
+    "checks": 5,
+    "mismatches": 0,
+    "source": "source-checks.json: unit checks",
+    "evidence_sha256": "3239375b83aadb5df76a7a1cedd079b12c81cb9a5929e3874e5b099952305652"
+  },
+  "positive_events": {
+    "train": {
+      "positives": 4679,
+      "distinct_events": 1854
+    },
+    "eval": {
+      "positives": 719,
+      "distinct_events": 212
+    },
+    "holdout": {
+      "positives": 1028,
+      "distinct_events": 321
+    }
+  },
+  "adversarial_battery": {
+    "version": "1.0.0",
+    "ok": true,
+    "input_digest": "2e108d8ed44443fcd27ea32f969f245cb0d326ed9f71c601693b228fbd255a52",
+    "code": {
+      "artifact_scrub.py": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68",
+      "leakage_battery.py": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3",
+      "recovery_recipes.py": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "freeze_sha256": "8e283b747c451f39a91272993ebddb9c19a4ea22e8fe43258cb7f8cd6976aa06",
+    "all_results_sha256": "4193931d00c09eb6a9305d1dbefc4be5a791d0b33945c9b3654e922877cd4a19",
+    "detail_files": {
+      "results-0000.jsonl": {
+        "sha256": "9131f8c58d2f6107b05cd0bcf137070049216ba67b66b33e62b5b0117ea08f06",
+        "bytes": 245504
+      },
+      "results-0001.jsonl": {
+        "sha256": "3bc19fedc59cb1f522a84e9ed53422b1b3109d83bf8fcb2ff958cf305ff53ebd",
+        "bytes": 87397
+      }
+    },
+    "exact": [],
+    "failures": [],
+    "flags": [
+      {
+        "name": "lookup:dam_length_ft+latitude",
+        "kind": "supervised",
+        "split": "holdout",
+        "sha256": "38b4cafdfde506f54322deb6786fb54e759ba58bbb30233c5b5ca3903553e9e1",
+        "rows": 4462,
+        "covered": 2,
+        "errors": 0,
+        "auc_covered": 1.0,
+        "auc_full": 0.5006318424815702
+      },
+      {
+        "name": "lookup:drainage_area_sq_mi+latitude",
+        "kind": "supervised",
+        "split": "holdout",
+        "sha256": "fd0862fd40cafbfe51a58809722e4a9d84dd4a09d62361a1ac0b1b35c7ca503d",
+        "rows": 4462,
+        "covered": 3,
+        "errors": 0,
+        "auc_covered": 1.0,
+        "auc_full": 0.5007773036401832
+      },
+      {
+        "name": "lookup:latitude+nid_height_ft",
+        "kind": "supervised",
+        "split": "eval",
+        "sha256": "1200b274846ef427d2e28fd4ca3b0ce7f63077c6825c212eb7f09d91e99119aa",
+        "rows": 2523,
+        "covered": 2,
+        "errors": 0,
+        "auc_covered": 1.0,
+        "auc_full": 0.5009721866721765
+      },
+      {
+        "name": "lookup_unanimous:age_at_assessment",
+        "kind": "supervised",
+        "split": "eval",
+        "sha256": "db0b1e534d4da2f71b415d6f07c6590e1771b861ab16ccb27271d3b64ef9919d",
+        "rows": 2523,
+        "covered": 4,
+        "errors": 0,
+        "auc_covered": 1.0,
+        "auc_full": 0.5015257394323849
+      },
+      {
+        "name": "lookup_unanimous:primary_dam_type+primary_owner_type",
+        "kind": "supervised",
+        "split": "eval",
+        "sha256": "e83982297774c2b5949f614d431a87f0beaa230583a39e161d77ad4ffd3e171e",
+        "rows": 2523,
+        "covered": 9,
+        "errors": 0,
+        "auc_covered": 1.0,
+        "auc_full": 0.5037422633677595
+      },
+      {
+        "name": "lookup_unanimous:primary_owner_type+primary_purpose",
+        "kind": "supervised",
+        "split": "holdout",
+        "sha256": "d0f478afb59777852d3f3bab0434c2d8651861df39a79cdcdd08853c93875013",
+        "rows": 4462,
+        "covered": 47,
+        "errors": 43,
+        "auc_covered": 0.043478260869565216,
+        "auc_full": 0.4939866611975915
+      }
+    ],
+    "flag_count": 6,
+    "attempted": {
+      "heuristic": 48,
+      "statistical": 486,
+      "supervised": 1104
+    },
+    "constant_or_uncovered": {
+      "heuristic": 17,
+      "statistical": 62,
+      "supervised": 297
+    },
+    "scope": {
+      "donors": [
+        "self",
+        "all"
+      ],
+      "exploratory_keys": 8,
+      "exploratory_operands": 8,
+      "max_columns": 128,
+      "scored_labels_read": false,
+      "tokens_per_column": 80,
+      "train_labels": "supervised controls only"
+    }
+  }
+}

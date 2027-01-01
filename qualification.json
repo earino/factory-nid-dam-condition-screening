@@ -1,0 +1,872 @@
+{
+ "ok": true,
+ "dataset": "/output/extract",
+ "gate_version": "1.6.2",
+ "artifact": {
+  "train": {
+   "file": "public/train.csv",
+   "sha256": "9c4d63a1dbdf74ab50bf97c8c1fea727997c005117a1404b6ee82136c0643736",
+   "bytes": 2740169
+  },
+  "eval": {
+   "file": "public/eval.csv",
+   "sha256": "b483bfb8f8d34bc31662b0d9cb43732d99b2756b85ec21d7f592bfdefa28c94c",
+   "bytes": 434839
+  },
+  "holdout": {
+   "file": "private/holdout.csv",
+   "sha256": "73fe1e3ef2da9ae3fadaf5e90e4acf64b8cd51c9c8ad02b5d8ba2cf87a0b7130",
+   "bytes": 798740
+  },
+  "meta.json": {
+   "file": "meta.json",
+   "sha256": "b74f9fc14cf8e1f85eabeee708ad9b3d7a66524cf5cc4f64451d281564905a4b",
+   "bytes": 1891
+  },
+  "quality.json": {
+   "file": "quality.json",
+   "sha256": "fcaf87e4cc0ad665a4eaf021c838a0e7e282424cc719ef4b64e6069b1442a16e",
+   "bytes": 24498
+  },
+  "scanned_files": {
+   "meta.json": "b74f9fc14cf8e1f85eabeee708ad9b3d7a66524cf5cc4f64451d281564905a4b",
+   "private/holdout.csv": "73fe1e3ef2da9ae3fadaf5e90e4acf64b8cd51c9c8ad02b5d8ba2cf87a0b7130",
+   "public/eval.csv": "b483bfb8f8d34bc31662b0d9cb43732d99b2756b85ec21d7f592bfdefa28c94c",
+   "public/train.csv": "9c4d63a1dbdf74ab50bf97c8c1fea727997c005117a1404b6ee82136c0643736",
+   "quality.json": "fcaf87e4cc0ad665a4eaf021c838a0e7e282424cc719ef4b64e6069b1442a16e"
+  },
+  "artifact_version": {
+   "digest": "f0f3b11ae4c56691344af1c7c65cdadf5cc3bcfe38e0566625da7a0c94c21fb9",
+   "components": [
+    "eval",
+    "holdout",
+    "meta.json",
+    "quality.json",
+    "train"
+   ]
+  }
+ },
+ "results": [
+  {
+   "check": "descriptor",
+   "ok": true,
+   "detail": "quality.json loaded for 'nid-dam-condition-screening'",
+   "evidence": {}
+  },
+  {
+   "check": "battery.exact_recovery",
+   "ok": true,
+   "detail": "Any zero-error exact reconstruction of a scored row blocks qualification",
+   "evidence": {
+    "version": "1.0.0",
+    "ok": true,
+    "input_digest": "2e108d8ed44443fcd27ea32f969f245cb0d326ed9f71c601693b228fbd255a52",
+    "code": {
+     "artifact_scrub.py": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68",
+     "leakage_battery.py": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3",
+     "recovery_recipes.py": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "freeze_sha256": "8e283b747c451f39a91272993ebddb9c19a4ea22e8fe43258cb7f8cd6976aa06",
+    "all_results_sha256": "4193931d00c09eb6a9305d1dbefc4be5a791d0b33945c9b3654e922877cd4a19",
+    "detail_files": {
+     "results-0000.jsonl": {
+      "sha256": "9131f8c58d2f6107b05cd0bcf137070049216ba67b66b33e62b5b0117ea08f06",
+      "bytes": 245504
+     },
+     "results-0001.jsonl": {
+      "sha256": "3bc19fedc59cb1f522a84e9ed53422b1b3109d83bf8fcb2ff958cf305ff53ebd",
+      "bytes": 87397
+     }
+    },
+    "exact": [],
+    "failures": [],
+    "flags": [
+     {
+      "name": "lookup:dam_length_ft+latitude",
+      "kind": "supervised",
+      "split": "holdout",
+      "sha256": "38b4cafdfde506f54322deb6786fb54e759ba58bbb30233c5b5ca3903553e9e1",
+      "rows": 4462,
+      "covered": 2,
+      "errors": 0,
+      "auc_covered": 1.0,
+      "auc_full": 0.5006318424815702
+     },
+     {
+      "name": "lookup:drainage_area_sq_mi+latitude",
+      "kind": "supervised",
+      "split": "holdout",
+      "sha256": "fd0862fd40cafbfe51a58809722e4a9d84dd4a09d62361a1ac0b1b35c7ca503d",
+      "rows": 4462,
+      "covered": 3,
+      "errors": 0,
+      "auc_covered": 1.0,
+      "auc_full": 0.5007773036401832
+     },
+     {
+      "name": "lookup:latitude+nid_height_ft",
+      "kind": "supervised",
+      "split": "eval",
+      "sha256": "1200b274846ef427d2e28fd4ca3b0ce7f63077c6825c212eb7f09d91e99119aa",
+      "rows": 2523,
+      "covered": 2,
+      "errors": 0,
+      "auc_covered": 1.0,
+      "auc_full": 0.5009721866721765
+     },
+     {
+      "name": "lookup_unanimous:age_at_assessment",
+      "kind": "supervised",
+      "split": "eval",
+      "sha256": "db0b1e534d4da2f71b415d6f07c6590e1771b861ab16ccb27271d3b64ef9919d",
+      "rows": 2523,
+      "covered": 4,
+      "errors": 0,
+      "auc_covered": 1.0,
+      "auc_full": 0.5015257394323849
+     },
+     {
+      "name": "lookup_unanimous:primary_dam_type+primary_owner_type",
+      "kind": "supervised",
+      "split": "eval",
+      "sha256": "e83982297774c2b5949f614d431a87f0beaa230583a39e161d77ad4ffd3e171e",
+      "rows": 2523,
+      "covered": 9,
+      "errors": 0,
+      "auc_covered": 1.0,
+      "auc_full": 0.5037422633677595
+     },
+     {
+      "name": "lookup_unanimous:primary_owner_type+primary_purpose",
+      "kind": "supervised",
+      "split": "holdout",
+      "sha256": "d0f478afb59777852d3f3bab0434c2d8651861df39a79cdcdd08853c93875013",
+      "rows": 4462,
+      "covered": 47,
+      "errors": 43,
+      "auc_covered": 0.043478260869565216,
+      "auc_full": 0.4939866611975915
+     }
+    ],
+    "flag_count": 6,
+    "attempted": {
+     "heuristic": 48,
+     "statistical": 486,
+     "supervised": 1104
+    },
+    "constant_or_uncovered": {
+     "heuristic": 17,
+     "statistical": 62,
+     "supervised": 297
+    },
+    "scope": {
+     "donors": [
+      "self",
+      "all"
+     ],
+     "exploratory_keys": 8,
+     "exploratory_operands": 8,
+     "max_columns": 128,
+     "scored_labels_read": false,
+     "tokens_per_column": 80,
+     "train_labels": "supervised controls only"
+    }
+   }
+  },
+  {
+   "check": "battery.recorded_in_quality",
+   "ok": true,
+   "detail": "Construction must record the computed battery receipt in quality.json; use --record-battery",
+   "evidence": {}
+  },
+  {
+   "check": "artifacts.no_shipped_answers",
+   "ok": true,
+   "detail": "Every generated artifact file is scanned for shipped answer scaffolds",
+   "evidence": {
+    "version": "1.0.1",
+    "ok": true,
+    "files": {
+     "meta.json": "b74f9fc14cf8e1f85eabeee708ad9b3d7a66524cf5cc4f64451d281564905a4b",
+     "private/holdout.csv": "73fe1e3ef2da9ae3fadaf5e90e4acf64b8cd51c9c8ad02b5d8ba2cf87a0b7130",
+     "public/eval.csv": "b483bfb8f8d34bc31662b0d9cb43732d99b2756b85ec21d7f592bfdefa28c94c",
+     "public/train.csv": "9c4d63a1dbdf74ab50bf97c8c1fea727997c005117a1404b6ee82136c0643736",
+     "quality.json": "fcaf87e4cc0ad665a4eaf021c838a0e7e282424cc719ef4b64e6069b1442a16e"
+    },
+    "tree_digest": "2c394579456da862d9528d5680d5d2cf5832254e193e87a7ad5f80b7337b8188",
+    "findings": [],
+    "finding_count": 0,
+    "truncated": false,
+    "scope": {
+     "identifier_count": 6985,
+     "scored_windows": [
+      [
+       "2024-01-01",
+       "2025-01-01"
+      ]
+     ],
+     "split_files_excluded": 3,
+     "executes_code": false
+    }
+   }
+  },
+  {
+   "check": "contract.declared",
+   "ok": true,
+   "detail": "evaluation_contract required: intended use, access, vintage and evidence",
+   "evidence": {}
+  },
+  {
+   "check": "contract.scope",
+   "ok": true,
+   "detail": "use='retrospective_research'; access='isolated_rows'; eval is development, holdout is final",
+   "evidence": {}
+  },
+  {
+   "check": "contract.vintage_and_selection",
+   "ok": true,
+   "detail": "Vintage, selection and limitations must be explicit; declarations are not measurements",
+   "evidence": {}
+  },
+  {
+   "check": "contract.label_availability",
+   "ok": true,
+   "detail": "No full-row availability ledger: training-label timing UNVERIFIED; retrospective use only",
+   "evidence": {}
+  },
+  {
+   "check": "contract.every_input_has_availability_evidence",
+   "ok": true,
+   "detail": "Every solver-visible non-target column needs availability evidence; missing: []",
+   "evidence": {}
+  },
+  {
+   "check": "contract.cross_row_review",
+   "ok": true,
+   "detail": "Document applicable cross-row probes and every solver-visible auxiliary file",
+   "evidence": {}
+  },
+  {
+   "check": "leakage.declared_columns",
+   "ok": true,
+   "detail": "every shipped column is declared",
+   "evidence": {
+    "undeclared": []
+   }
+  },
+  {
+   "check": "leakage.answer_source_absent",
+   "ok": true,
+   "detail": "no answer source or post-hoc column is shipped",
+   "evidence": {
+    "shipped_forbidden": []
+   }
+  },
+  {
+   "check": "leakage.every_column_could_be_scored",
+   "ok": true,
+   "detail": "every column was scored for leakage",
+   "evidence": {
+    "unscorable": []
+   }
+  },
+  {
+   "check": "leakage.no_single_column_determines_the_target",
+   "ok": true,
+   "detail": "no shipped column separates the classes on its own",
+   "evidence": {
+    "offenders": [],
+    "high_cardinality": [
+     "dam_length_ft@eval",
+     "dam_length_ft@holdout",
+     "drainage_area_sq_mi@eval",
+     "drainage_area_sq_mi@holdout",
+     "max_discharge_cfs@eval",
+     "max_discharge_cfs@holdout",
+     "max_discharge_cfs@train",
+     "max_storage_acre_ft@eval",
+     "max_storage_acre_ft@holdout",
+     "max_storage_acre_ft@train",
+     "nidid@eval",
+     "nidid@holdout",
+     "nidid@train",
+     "normal_storage_acre_ft@eval",
+     "normal_storage_acre_ft@holdout",
+     "surface_area_acres@eval",
+     "surface_area_acres@holdout"
+    ],
+    "high_cardinality_levels": [
+     {
+      "column": "nidid",
+      "split": "train",
+      "levels": 16044
+     },
+     {
+      "column": "max_storage_acre_ft",
+      "split": "train",
+      "levels": 4135
+     },
+     {
+      "column": "max_discharge_cfs",
+      "split": "train",
+      "levels": 3628
+     },
+     {
+      "column": "nidid",
+      "split": "eval",
+      "levels": 2523
+     },
+     {
+      "column": "dam_length_ft",
+      "split": "eval",
+      "levels": 865
+     },
+     {
+      "column": "max_storage_acre_ft",
+      "split": "eval",
+      "levels": 1371
+     },
+     {
+      "column": "normal_storage_acre_ft",
+      "split": "eval",
+      "levels": 1005
+     },
+     {
+      "column": "surface_area_acres",
+      "split": "eval",
+      "levels": 714
+     },
+     {
+      "column": "drainage_area_sq_mi",
+      "split": "eval",
+      "levels": 731
+     },
+     {
+      "column": "max_discharge_cfs",
+      "split": "eval",
+      "levels": 1170
+     },
+     {
+      "column": "nidid",
+      "split": "holdout",
+      "levels": 4462
+     },
+     {
+      "column": "dam_length_ft",
+      "split": "holdout",
+      "levels": 1421
+     },
+     {
+      "column": "max_storage_acre_ft",
+      "split": "holdout",
+      "levels": 2320
+     },
+     {
+      "column": "normal_storage_acre_ft",
+      "split": "holdout",
+      "levels": 1875
+     },
+     {
+      "column": "surface_area_acres",
+      "split": "holdout",
+      "levels": 1256
+     },
+     {
+      "column": "drainage_area_sq_mi",
+      "split": "holdout",
+      "levels": 1616
+     },
+     {
+      "column": "max_discharge_cfs",
+      "split": "holdout",
+      "levels": 2097
+     }
+    ],
+    "missing_splits": []
+   }
+  },
+  {
+   "check": "timing.prediction_time_declared",
+   "ok": true,
+   "detail": "prediction instant is declared",
+   "evidence": {}
+  },
+  {
+   "check": "timing.no_post_hoc_feature",
+   "ok": true,
+   "detail": "no feature is documented as post-hoc",
+   "evidence": {
+    "overlap": []
+   }
+  },
+  {
+   "check": "timing.label_source_is_not_a_feature",
+   "ok": true,
+   "detail": "the label source is not a feature",
+   "evidence": {
+    "source_features": []
+   }
+  },
+  {
+   "check": "timing.every_feature_documented",
+   "ok": true,
+   "detail": "features documented as available 'prediction_time'",
+   "evidence": {
+    "features_documented_at": "prediction_time"
+   }
+  },
+  {
+   "check": "timing.instant_declared",
+   "ok": true,
+   "detail": "prediction instant kind='event_time' citation=True",
+   "evidence": {
+    "prediction_instant": {
+     "citation": "Per-row CONDITION_ASSESS_DATE is the administrative assessment event; the register documents no reporting period or publication lag, so no lag is claimed.",
+     "days_after_period_end": null,
+     "kind": "event_time",
+     "period": null
+    }
+   }
+  },
+  {
+   "check": "timing.publication_lag_measured",
+   "ok": true,
+   "detail": "0 of 0 observed period_end -> published dates are usable",
+   "evidence": {
+    "observations": [],
+    "measured_lag_days": null,
+    "source_kind": "administrative_record"
+   }
+  },
+  {
+   "check": "timing.event_feature_availability_unverified",
+   "ok": true,
+   "detail": "Administrative current-vintage retrospective research: event-time availability UNVERIFIED; no period lag invented",
+   "evidence": {
+    "features_lag_days": null,
+    "instant_lag_days": null,
+    "measured_lag_days": null
+   }
+  },
+  {
+   "check": "timing.instant_accounts_for_publication_lag",
+   "ok": true,
+   "detail": "instant kind is 'event_time' while features publish Noned after the period",
+   "evidence": {
+    "kind": "event_time",
+    "features_lag_days": null
+   }
+  },
+  {
+   "check": "timing.selection_uses_only_available_data",
+   "ok": true,
+   "detail": "row selection declares its latest period as 'all available'",
+   "evidence": {
+    "latest_period_used": "all available",
+    "fields": [
+     "CONDITION_ASSESS_DATE",
+     "IS_ASSOCIATED_STRUCTURE",
+     "CONDITION_ASSESSMENT"
+    ],
+    "rule": "Every main-dam record carrying one of the four rated condition values and a non-null assessment date is eligible; eligibility never depends on the label value and no record is selected by outcome."
+   }
+  },
+  {
+   "check": "units.measured_columns_declare_unit_and_frame",
+   "ok": true,
+   "detail": "13 measured column(s) declare unit and frame",
+   "evidence": {
+    "measurements": [
+     {
+      "column": "dam_height_ft",
+      "frame": "NID DAM_HEIGHT, as-built structure height",
+      "unit": "feet"
+     },
+     {
+      "column": "dam_length_ft",
+      "frame": "NID DAM_LENGTH, crest length",
+      "unit": "feet"
+     },
+     {
+      "column": "nid_height_ft",
+      "frame": "NID NID_HEIGHT, rounded height",
+      "unit": "feet"
+     },
+     {
+      "column": "nid_storage_acre_ft",
+      "frame": "NID NID_STORAGE, reservoir storage",
+      "unit": "acre-feet"
+     },
+     {
+      "column": "max_storage_acre_ft",
+      "frame": "NID MAX_STORAGE, maximum reservoir storage",
+      "unit": "acre-feet"
+     },
+     {
+      "column": "normal_storage_acre_ft",
+      "frame": "NID NORMAL_STORAGE, normal reservoir storage",
+      "unit": "acre-feet"
+     },
+     {
+      "column": "surface_area_acres",
+      "frame": "NID SURFACE_AREA, reservoir surface area",
+      "unit": "acres"
+     },
+     {
+      "column": "drainage_area_sq_mi",
+      "frame": "NID DRAINAGE_AREA, upstream catchment area",
+      "unit": "square miles"
+     },
+     {
+      "column": "spillway_width_ft",
+      "frame": "NID SPILLWAY_WIDTH, spillway width",
+      "unit": "feet"
+     },
+     {
+      "column": "max_discharge_cfs",
+      "frame": "NID MAX_DISCHARGE, spillway capacity",
+      "unit": "cubic feet per second"
+     },
+     {
+      "column": "age_at_assessment",
+      "frame": "assessment year minus YEAR_COMPLETED",
+      "unit": "years"
+     },
+     {
+      "column": "latitude",
+      "frame": "NID latitude at dam centerline, NAD83",
+      "unit": "decimal degrees"
+     },
+     {
+      "column": "longitude",
+      "frame": "NID longitude at dam centerline, NAD83",
+      "unit": "decimal degrees"
+     }
+    ]
+   }
+  },
+  {
+   "check": "units.validation_receipt",
+   "ok": true,
+   "detail": "No external threshold, so no unit-validation receipt is required",
+   "evidence": {}
+  },
+  {
+   "check": "splits.time_column_declared",
+   "ok": true,
+   "detail": "split overlap is checked against 'assessment_date'",
+   "evidence": {}
+  },
+  {
+   "check": "splits.machine_readable_windows",
+   "ok": true,
+   "detail": "train/eval/holdout windows are declared with start/end",
+   "evidence": {
+    "split_windows": {
+     "eval": {
+      "end": "2025-01-01T00:00:00.000",
+      "start": "2024-01-01T00:00:00.000"
+     },
+     "holdout": {
+      "end": null,
+      "start": "2025-01-01T00:00:00.000"
+     },
+     "train": {
+      "end": "2024-01-01T00:00:00.000",
+      "start": null
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.files_present",
+   "ok": true,
+   "detail": "all three split files exist",
+   "evidence": {
+    "missing": []
+   }
+  },
+  {
+   "check": "splits.non_empty",
+   "ok": true,
+   "detail": "every split has rows",
+   "evidence": {
+    "train": {
+     "rows": 16044,
+     "positives": 4679,
+     "negatives": 11365,
+     "positive_rate": 0.291636
+    },
+    "eval": {
+     "rows": 2523,
+     "positives": 719,
+     "negatives": 1804,
+     "positive_rate": 0.284978
+    },
+    "holdout": {
+     "rows": 4462,
+     "positives": 1028,
+     "negatives": 3434,
+     "positive_rate": 0.23039
+    }
+   }
+  },
+  {
+   "check": "splits.eval_and_holdout_have_both_classes",
+   "ok": true,
+   "detail": "eval and holdout each contain positives and negatives",
+   "evidence": {
+    "train": {
+     "rows": 16044,
+     "positives": 4679,
+     "negatives": 11365,
+     "positive_rate": 0.291636
+    },
+    "eval": {
+     "rows": 2523,
+     "positives": 719,
+     "negatives": 1804,
+     "positive_rate": 0.284978
+    },
+    "holdout": {
+     "rows": 4462,
+     "positives": 1028,
+     "negatives": 3434,
+     "positive_rate": 0.23039
+    }
+   }
+  },
+  {
+   "check": "splits.positive_events_declared",
+   "ok": true,
+   "detail": "eval and holdout declare positives and distinct events",
+   "evidence": {
+    "declared": {
+     "train": {
+      "positives": 4679,
+      "distinct_events": 1854
+     },
+     "eval": {
+      "positives": 719,
+      "distinct_events": 212
+     },
+     "holdout": {
+      "positives": 1028,
+      "distinct_events": 321
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.positive_events_match_rows",
+   "ok": true,
+   "detail": "declared positive counts match the rows",
+   "evidence": {
+    "mismatched": []
+   }
+  },
+  {
+   "check": "splits.event_key_column_declared",
+   "ok": true,
+   "detail": "clustered events are counted by 'assessment_date' (date part)",
+   "evidence": {}
+  },
+  {
+   "check": "splits.distinct_events_match_rows",
+   "ok": true,
+   "detail": "declared clustered event counts match the rows",
+   "evidence": {
+    "recomputed": {
+     "train": 1854,
+     "eval": 212,
+     "holdout": 321
+    },
+    "declared": {
+     "train": {
+      "positives": 4679,
+      "distinct_events": 1854
+     },
+     "eval": {
+      "positives": 719,
+      "distinct_events": 212
+     },
+     "holdout": {
+      "positives": 1028,
+      "distinct_events": 321
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.enough_clustered_positives",
+   "ok": true,
+   "detail": "eval and holdout carry enough independent positive events to score",
+   "evidence": {
+    "thin": [],
+    "recomputed_events": {
+     "train": 1854,
+     "eval": 212,
+     "holdout": 321
+    },
+    "minimums": {
+     "positives": 30,
+     "distinct_events": 20
+    }
+   }
+  },
+  {
+   "check": "splits.rates_not_uniform",
+   "ok": true,
+   "detail": "positive rates are between 0 and 1",
+   "evidence": {
+    "rates": [
+     0.291636,
+     0.284978,
+     0.23039
+    ]
+   }
+  },
+  {
+   "check": "splits.actual_ranges_computed",
+   "ok": true,
+   "detail": "row timestamps found for every split",
+   "evidence": {
+    "ranges": {
+     "train": {
+      "min": "1999-04-16T12:00:00.000",
+      "max": "2023-12-29T12:00:00.000"
+     },
+     "eval": {
+      "min": "2024-01-02T12:00:00.000",
+      "max": "2024-12-31T12:00:00.000"
+     },
+     "holdout": {
+      "min": "2025-01-02T12:00:00.000",
+      "max": "2026-12-22T12:00:00.000"
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.actual_ranges_disjoint",
+   "ok": true,
+   "detail": "the rows of the three splits occupy disjoint periods",
+   "evidence": {
+    "ranges": {
+     "train": {
+      "min": "1999-04-16T12:00:00.000",
+      "max": "2023-12-29T12:00:00.000"
+     },
+     "eval": {
+      "min": "2024-01-02T12:00:00.000",
+      "max": "2024-12-31T12:00:00.000"
+     },
+     "holdout": {
+      "min": "2025-01-02T12:00:00.000",
+      "max": "2026-12-22T12:00:00.000"
+     }
+    },
+    "overlaps": []
+   }
+  },
+  {
+   "check": "splits.rows_within_declared_windows",
+   "ok": true,
+   "detail": "every row falls inside its split's declared window",
+   "evidence": {
+    "windows": {
+     "eval": {
+      "end": "2025-01-01T00:00:00.000",
+      "start": "2024-01-01T00:00:00.000"
+     },
+     "holdout": {
+      "end": null,
+      "start": "2025-01-01T00:00:00.000"
+     },
+     "train": {
+      "end": "2024-01-01T00:00:00.000",
+      "start": null
+     }
+    },
+    "ranges": {
+     "train": {
+      "min": "1999-04-16T12:00:00.000",
+      "max": "2023-12-29T12:00:00.000"
+     },
+     "eval": {
+      "min": "2024-01-02T12:00:00.000",
+      "max": "2024-12-31T12:00:00.000"
+     },
+     "holdout": {
+      "min": "2025-01-02T12:00:00.000",
+      "max": "2026-12-22T12:00:00.000"
+     }
+    }
+   }
+  },
+  {
+   "check": "splits.no_cross_split_entities",
+   "ok": true,
+   "detail": "no nidid appears in more than one split",
+   "evidence": {
+    "shared_sample": [],
+    "shared_count": 0
+   }
+  },
+  {
+   "check": "splits.duplicate_entities_within_splits",
+   "ok": true,
+   "detail": "0 repeated-identifier rows within splits, at most the declared 0",
+   "evidence": {
+    "duplicate_rows": {},
+    "declared": 0
+   }
+  },
+  {
+   "check": "runner.layout",
+   "ok": true,
+   "detail": "holdout is private and train/eval are public",
+   "evidence": {}
+  },
+  {
+   "check": "runner.meta_json_keys",
+   "ok": true,
+   "detail": "meta.json carries the keys the runner reads",
+   "evidence": {
+    "keys": [
+     "columns",
+     "description",
+     "id_columns",
+     "name",
+     "positive_label",
+     "positive_rate",
+     "rows",
+     "split",
+     "split_description",
+     "target"
+    ]
+   }
+  },
+  {
+   "check": "runner.meta_matches_files",
+   "ok": true,
+   "detail": "meta.json agrees with the split files",
+   "evidence": {
+    "problems": []
+   }
+  },
+  {
+   "check": "runner.meta_counts_match_files",
+   "ok": true,
+   "detail": "meta rows and rates match the files",
+   "evidence": {}
+  },
+  {
+   "check": "runner.id_columns_are_not_features",
+   "ok": true,
+   "detail": "declared identifiers are not also listed as features",
+   "evidence": {}
+  }
+ ],
+ "failed_checks": []
+}

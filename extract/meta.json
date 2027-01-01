@@ -1,0 +1,60 @@
+{
+  "name": "nid-dam-condition-screening",
+  "description": "Given only the physical, hydraulic, ownership and downstream-hazard attributes recorded for a dam, will the regulating agency rate its condition as Poor or Unsatisfactory at the upcoming condition assessment?",
+  "target": "poor_or_unsatisfactory",
+  "positive_label": 1,
+  "id_columns": [
+    "nidid"
+  ],
+  "columns": [
+    "nidid",
+    "assessment_date",
+    "year_completed",
+    "age_at_assessment",
+    "dam_height_ft",
+    "dam_length_ft",
+    "nid_height_ft",
+    "nid_storage_acre_ft",
+    "max_storage_acre_ft",
+    "normal_storage_acre_ft",
+    "surface_area_acres",
+    "drainage_area_sq_mi",
+    "primary_dam_type",
+    "spillway_type",
+    "spillway_width_ft",
+    "max_discharge_cfs",
+    "hazard_potential",
+    "primary_purpose",
+    "primary_owner_type",
+    "state",
+    "primary_source_agency",
+    "latitude",
+    "longitude",
+    "poor_or_unsatisfactory"
+  ],
+  "rows": {
+    "train": 16044,
+    "eval": 2523,
+    "holdout": 4462
+  },
+  "positive_rate": {
+    "train": 0.2916355023684867,
+    "eval": 0.284978200554895,
+    "holdout": 0.23038995965934558
+  },
+  "split": {
+    "eval": {
+      "end": "2025-01-01T00:00:00.000",
+      "start": "2024-01-01T00:00:00.000"
+    },
+    "holdout": {
+      "end": null,
+      "start": "2025-01-01T00:00:00.000"
+    },
+    "train": {
+      "end": "2024-01-01T00:00:00.000",
+      "start": null
+    }
+  },
+  "split_description": "Chronological on CONDITION_ASSESS_DATE with fixed, frozen boundaries: train = assessment date <= 2023-12-31; eval = 2024-01-01 to 2024-12-31; holdout = assessment date >= 2025-01-01. No embargo interval is required because the snapshot holds one assessment per dam, so no dam appears in two splits; the entity-disjointness that an embargo would buy is already structural. Boundaries are fixed before any model is fit and are not tuned."
+}

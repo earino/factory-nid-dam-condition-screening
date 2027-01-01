@@ -1,0 +1,49 @@
+{
+  "protocol": "Existing unmodified runner baseline on public validation only; no holdout scoring",
+  "rows": 2523,
+  "metrics": {
+    "full_model": {
+      "auc": 0.7682973087159118,
+      "brier": 0.16338555660761586
+    },
+    "majority_prior": {
+      "auc": 0.5,
+      "brier": 0.2038099454308262
+    },
+    "calendar_identity": {
+      "auc": 0.48718386586445217,
+      "brier": 0.20646620707369864
+    }
+  },
+  "by_year": {
+    "2024": {
+      "rows": 2523,
+      "positive_rate": 0.284978200554895,
+      "metrics": {
+        "full_model": {
+          "auc": 0.7682973087159118,
+          "brier": 0.16338555660761586
+        },
+        "majority_prior": {
+          "auc": 0.5,
+          "brier": 0.2038099454308262
+        },
+        "calendar_identity": {
+          "auc": 0.48718386586445217,
+          "brier": 0.20646620707369864
+        }
+      }
+    }
+  },
+  "majority_accuracy": 0.715021799445105,
+  "calendar_identity_unseen_rows": 0,
+  "persistence": "Not applicable; see construction notes",
+  "limitations": [
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "runner_files": {
+    "train.py": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8",
+    "validate.py": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b",
+    "validate.sh": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+  }
+}

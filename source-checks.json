@@ -1,0 +1,291 @@
+{
+  "checks": [
+    {
+      "check": "publisher count response exposes count",
+      "observed": "keys count",
+      "expected": "JSON object with a count property for the whole layer",
+      "passed": true
+    },
+    {
+      "check": "publisher record count positive",
+      "observed": "92685",
+      "expected": "positive record count for the whole layer",
+      "passed": true
+    },
+    {
+      "check": "paged row count equals count query",
+      "observed": "92685",
+      "expected": "count of 92685 records for the whole layer",
+      "passed": true
+    },
+    {
+      "check": "requested source fields returned by service",
+      "observed": "selected archive member nid_page_00000.json; observed headers OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE; missing names none",
+      "expected": "expected headers OBJECTID,NIDID,CONDITION_ASSESSMENT,CONDITION_ASSESS_DATE,IS_ASSOCIATED_STRUCTURE,YEAR_COMPLETED,DAM_HEIGHT,DAM_LENGTH,NID_HEIGHT,NID_STORAGE,MAX_STORAGE,NORMAL_STORAGE,SURFACE_AREA,DRAINAGE_AREA,PRIMARY_DAM_TYPE,SPILLWAY_TYPE,SPILLWAY_WIDTH,MAX_DISCHARGE,HAZARD_POTENTIAL,PRIMARY_PURPOSE,PRIMARY_OWNER_TYPE,STATE,PRIMARY_SOURCE_AGENCY,LATITUDE,LONGITUDE",
+      "passed": true
+    },
+    {
+      "check": "page checksums recorded",
+      "observed": "47 pages; first 12f4f0fd21a46cbc",
+      "expected": "one 64-hex SHA-256 digest for each fetched page",
+      "passed": true
+    },
+    {
+      "check": "attributes frame built",
+      "observed": "rows 92685; columns 25",
+      "expected": "at least one row and one attribute column",
+      "passed": true
+    },
+    {
+      "check": "condition assessment dates parsed",
+      "observed": "parsed_non_null 40431; usable_in_range 40431; out_of_range 0; min 1965-01-01 12:00:00; max 2026-12-22 12:00:00",
+      "expected": "epoch milliseconds convert to UTC datetimes dated 1900 through 2100; values outside that range are treated as unusable and left unset rather than compared",
+      "passed": true
+    },
+    {
+      "check": "epoch millisecond date conversion example",
+      "observed": "identifier CA00358 raw 1787659200000.0 converted 2026-08-25 12:00:00",
+      "expected": "esriFieldTypeDate epoch milliseconds converted to a UTC datetime",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "condition rating vocabulary",
+      "observed": "observed tokens and counts {\"\": 17952, \"Fair\": 12730, \"Not Available\": 3517, \"Not Rated\": 36525, \"Poor\": 7917, \"Satisfactory\": 12918, \"Unsatisfactory\": 1126}",
+      "expected": "each observed token is one of the four rated values, a non-substantive placeholder the service emits for an unrated dam (Not Rated, Not Available), or blank",
+      "passed": true
+    },
+    {
+      "check": "associated structure flag vocabulary",
+      "observed": "observed tokens No,Yes; normalized values No,Yes; unmapped tokens none",
+      "expected": "raw tokens map to Yes or No, with 1, 0, true and false accepted and recognized placeholder tokens treated as missing",
+      "passed": true
+    },
+    {
+      "check": "hazard potential vocabulary",
+      "observed": "observed High,Low,Significant,Undetermined",
+      "expected": "subset of High,Low,Significant,Undetermined",
+      "passed": true
+    },
+    {
+      "check": "unrated, placeholder and undated records counted and excluded",
+      "observed": "not_rated 36525; placeholder_not_available 3517; blank 17952; total_unrated 57994; rated_without_date 2118",
+      "expected": "Not Rated, the service placeholder Not Available and blank ratings stay unlabelled, and rated records without an assessment date cannot be placed in a split",
+      "passed": true
+    },
+    {
+      "check": "population filter applied",
+      "observed": "kept 23033; download 92685; dropped 69652",
+      "expected": "main dams only, one of the four rated values, a dated assessment, completion year 1800 through the assessment year, height above zero, storage above zero",
+      "passed": true
+    },
+    {
+      "check": "shipped rows satisfy the population rules",
+      "observed": "rows 23033; min_completed 1800.0; max_age 226.0; min_height 2.0; min_storage 0.1",
+      "expected": "every retained row is a rated main dam with completion year at or before the assessment year and positive height and storage",
+      "passed": true
+    },
+    {
+      "check": "binary label distribution",
+      "observed": "positives 6426; negatives 16607",
+      "expected": "Poor or Unsatisfactory mapped to 1, Fair or Satisfactory mapped to 0, Not Rated, Not Available and blank excluded",
+      "passed": true
+    },
+    {
+      "check": "one retained row per main dam identifier",
+      "observed": "duplicates_before 4; duplicates_after 0; retained 23029",
+      "expected": "at most one retained row per NIDID; if the snapshot repeats a dam the latest assessment is retained",
+      "passed": true
+    },
+    {
+      "check": "train split nonempty",
+      "observed": "16044",
+      "expected": "at least one row",
+      "passed": true
+    },
+    {
+      "check": "train split has both classes",
+      "observed": "positives 4679; negatives 11365",
+      "expected": "both target classes present in the split",
+      "passed": true
+    },
+    {
+      "check": "eval split nonempty",
+      "observed": "2523",
+      "expected": "at least one row",
+      "passed": true
+    },
+    {
+      "check": "eval split has both classes",
+      "observed": "positives 719; negatives 1804",
+      "expected": "both target classes present in the split",
+      "passed": true
+    },
+    {
+      "check": "holdout split nonempty",
+      "observed": "4462",
+      "expected": "at least one row",
+      "passed": true
+    },
+    {
+      "check": "holdout split has both classes",
+      "observed": "positives 1028; negatives 3434",
+      "expected": "both target classes present in the split",
+      "passed": true
+    },
+    {
+      "check": "chronological split boundaries",
+      "observed": "train_max 2023-12-29 12:00:00; eval_min 2024-01-02 12:00:00; eval_max 2024-12-31 12:00:00; holdout_min 2025-01-02 12:00:00",
+      "expected": "train before 2024-01-01, eval from 2024-01-01 up to 2025-01-01, holdout from 2025-01-01",
+      "passed": true
+    },
+    {
+      "check": "identifier sets disjoint across splits",
+      "observed": "train 16044; eval 2523; holdout 4462; overlaps 0",
+      "expected": "no NIDID appears in more than one split",
+      "passed": true
+    },
+    {
+      "check": "all eligible rows placed in one split",
+      "observed": "23029",
+      "expected": "equals the eligible population of 23029",
+      "passed": true
+    },
+    {
+      "check": "label and post-assessment columns kept out of shipped columns",
+      "observed": "leaked none",
+      "expected": "no label column, no raw assessment date and no post-assessment field among shipped columns",
+      "passed": true
+    },
+    {
+      "check": "dam_height_ft unit and frame",
+      "observed": "exemplar dam AZ10453 value 40.0; negative values 0; non_null 16044; median 25.0",
+      "expected": "NID DAM_HEIGHT records structure height in feet; observed magnitudes are finite and non-negative, which is what the documented unit implies",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "nid_storage_acre_ft unit and frame",
+      "observed": "exemplar dam AZ10453 value 4700.0; negative values 0; non_null 16044; median 219.0",
+      "expected": "NID NID_STORAGE records reservoir storage in acre-feet; observed magnitudes are finite and non-negative, which is what the documented unit implies",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "max_discharge_cfs unit and frame",
+      "observed": "exemplar dam MD00335 value 204.0; negative values 0; non_null 10945; median 584.0",
+      "expected": "NID MAX_DISCHARGE records spillway capacity in cubic feet per second; observed magnitudes are finite and non-negative, which is what the documented unit implies",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "surface_area_acres unit and frame",
+      "observed": "exemplar dam AZ10453 value 4.0; negative values 0; non_null 15502; median 17.0",
+      "expected": "NID SURFACE_AREA records reservoir surface area in acres; observed magnitudes are finite and non-negative, which is what the documented unit implies",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "declared feature columns parsed with observed non-null values",
+      "observed": "non_null_counts {\"age_at_assessment\": 34557, \"dam_height_ft\": 82734, \"dam_length_ft\": 78671, \"drainage_area_sq_mi\": 61816, \"hazard_potential\": 92685, \"latitude\": 92681, \"longitude\": 92681, \"max_discharge_cfs\": 46131, \"max_storage_acre_ft\": 89692, \"nid_height_ft\": 92685, \"nid_storage_acre_ft\": 89730, \"normal_storage_acre_ft\": 85946, \"primary_dam_type\": 92685, \"primary_owner_type\": 92685, \"primary_purpose\": 92685, \"primary_source_agency\": 92685, \"spillway_type\": 92685, \"spillway_width_ft\": 42774, \"state\": 92685, \"surface_area_acres\": 72406, \"year_completed\": 73717}; empty names none",
+      "expected": "every declared feature name is present in the parsed frame and carries at least one non-null value in the download; missing values stay missing",
+      "passed": true
+    },
+    {
+      "check": "training coverage of declared feature columns",
+      "observed": "columns 21; weakest spillway_width_ft share 0.502; strongest_share 1.000",
+      "expected": "all declared feature names present in the built rows; coverage reported and missing values left missing",
+      "passed": true
+    },
+    {
+      "check": "train csv written",
+      "observed": "/output/extract/public/train.csv",
+      "expected": "file exists at the declared location",
+      "passed": true
+    },
+    {
+      "check": "train csv header",
+      "observed": "observed_columns nidid,assessment_date,year_completed,age_at_assessment,dam_height_ft,dam_length_ft,nid_height_ft,nid_storage_acre_ft,max_storage_acre_ft,normal_storage_acre_ft,surface_area_acres,drainage_area_sq_mi,primary_dam_type,spillway_type,spillway_width_ft,max_discharge_cfs,hazard_potential,primary_purpose,primary_owner_type,state,primary_source_agency,latitude,longitude,poor_or_unsatisfactory",
+      "expected": "expected_columns nidid,assessment_date,year_completed,age_at_assessment,dam_height_ft,dam_length_ft,nid_height_ft,nid_storage_acre_ft,max_storage_acre_ft,normal_storage_acre_ft,surface_area_acres,drainage_area_sq_mi,primary_dam_type,spillway_type,spillway_width_ft,max_discharge_cfs,hazard_potential,primary_purpose,primary_owner_type,state,primary_source_agency,latitude,longitude,poor_or_unsatisfactory",
+      "passed": true
+    },
+    {
+      "check": "train csv row count",
+      "observed": "16044",
+      "expected": "matches the built frame of 16044 rows",
+      "passed": true
+    },
+    {
+      "check": "train csv target is binary",
+      "observed": "[0, 1]",
+      "expected": "values limited to 0 and 1",
+      "passed": true
+    },
+    {
+      "check": "train csv identifiers and times populated",
+      "observed": "null_ids 0; duplicate_ids 0; null_times 0",
+      "expected": "every shipped row carries a stable identifier and a parseable time value",
+      "passed": true
+    },
+    {
+      "check": "eval csv written",
+      "observed": "/output/extract/public/eval.csv",
+      "expected": "file exists at the declared location",
+      "passed": true
+    },
+    {
+      "check": "eval csv header",
+      "observed": "observed_columns nidid,assessment_date,year_completed,age_at_assessment,dam_height_ft,dam_length_ft,nid_height_ft,nid_storage_acre_ft,max_storage_acre_ft,normal_storage_acre_ft,surface_area_acres,drainage_area_sq_mi,primary_dam_type,spillway_type,spillway_width_ft,max_discharge_cfs,hazard_potential,primary_purpose,primary_owner_type,state,primary_source_agency,latitude,longitude,poor_or_unsatisfactory",
+      "expected": "expected_columns nidid,assessment_date,year_completed,age_at_assessment,dam_height_ft,dam_length_ft,nid_height_ft,nid_storage_acre_ft,max_storage_acre_ft,normal_storage_acre_ft,surface_area_acres,drainage_area_sq_mi,primary_dam_type,spillway_type,spillway_width_ft,max_discharge_cfs,hazard_potential,primary_purpose,primary_owner_type,state,primary_source_agency,latitude,longitude,poor_or_unsatisfactory",
+      "passed": true
+    },
+    {
+      "check": "eval csv row count",
+      "observed": "2523",
+      "expected": "matches the built frame of 2523 rows",
+      "passed": true
+    },
+    {
+      "check": "eval csv target is binary",
+      "observed": "[0, 1]",
+      "expected": "values limited to 0 and 1",
+      "passed": true
+    },
+    {
+      "check": "eval csv identifiers and times populated",
+      "observed": "null_ids 0; duplicate_ids 0; null_times 0",
+      "expected": "every shipped row carries a stable identifier and a parseable time value",
+      "passed": true
+    },
+    {
+      "check": "holdout csv written",
+      "observed": "/output/extract/private/holdout.csv",
+      "expected": "file exists at the declared location",
+      "passed": true
+    },
+    {
+      "check": "holdout csv header",
+      "observed": "observed_columns nidid,assessment_date,year_completed,age_at_assessment,dam_height_ft,dam_length_ft,nid_height_ft,nid_storage_acre_ft,max_storage_acre_ft,normal_storage_acre_ft,surface_area_acres,drainage_area_sq_mi,primary_dam_type,spillway_type,spillway_width_ft,max_discharge_cfs,hazard_potential,primary_purpose,primary_owner_type,state,primary_source_agency,latitude,longitude,poor_or_unsatisfactory",
+      "expected": "expected_columns nidid,assessment_date,year_completed,age_at_assessment,dam_height_ft,dam_length_ft,nid_height_ft,nid_storage_acre_ft,max_storage_acre_ft,normal_storage_acre_ft,surface_area_acres,drainage_area_sq_mi,primary_dam_type,spillway_type,spillway_width_ft,max_discharge_cfs,hazard_potential,primary_purpose,primary_owner_type,state,primary_source_agency,latitude,longitude,poor_or_unsatisfactory",
+      "passed": true
+    },
+    {
+      "check": "holdout csv row count",
+      "observed": "4462",
+      "expected": "matches the built frame of 4462 rows",
+      "passed": true
+    },
+    {
+      "check": "holdout csv target is binary",
+      "observed": "[0, 1]",
+      "expected": "values limited to 0 and 1",
+      "passed": true
+    },
+    {
+      "check": "holdout csv identifiers and times populated",
+      "observed": "null_ids 0; duplicate_ids 0; null_times 0",
+      "expected": "every shipped row carries a stable identifier and a parseable time value",
+      "passed": true
+    }
+  ]
+}
